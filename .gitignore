@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+skany_run_all/
+.u2net/
+*.avi
+*.FCStd1
+*.kicad_prl
+*-backups/
+.DS_Store
+Thumbs.db
